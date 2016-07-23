@@ -12,19 +12,19 @@ I created sample programs of the following functions. I think that the following
 
 For more information, please see the video.
 
-[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ.jpg)](http://www.youtube.com/embed/eEgV6jvVV0c)
+[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ_part2.jpg)](http://www.youtube.com/embed/eEgV6jvVV0c)
 
 <iframe width="560" height="315" src="" frameborder="0" allowfullscreen></iframe>
 
-Sample programs and the sample image are located in the following.I will manage the sample program in "GitHub".
+Sample programs and the sample image are located in the following.
 
-;Sample programs
-:[[OCV_ConvexHull.java|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_ConvexHull.java]] 
-:[[OCV_FitEllipse.java|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_FitEllipse.java]] 
-:[[OCV_MinAreaRect.java|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_MinAreaRect.java]] 
-:[[OCV_MinEnclosingCircle.java|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_MinEnclosingCircle.java]] 
-:[[OCV__LoadLibrary.java|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV__LoadLibrary.java]] （previous video）
-:[[OCV_BoundingRect.java|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_BoundingRect.java]] （previous video）
+##Sample programs
+*[OCV_ConvexHull.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_ConvexHull.java)
+*[OCV_FitEllipse.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_FitEllipse.java) 
+*[OCV_MinAreaRect.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_MinAreaRect.java) 
+*[OCV_MinEnclosingCircle.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_MinEnclosingCircle.java) 
+*[OCV__LoadLibrary.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV__LoadLibrary.java) （previous video）
+*[OCV_BoundingRect.java]https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_BoundingRect.java) （previous video）
 
-;The sample Image
-:[[BoundingRect_Sample.png|http://www.ne.jp/asahi/umi/noboru/img/BoundingRect_Sample.png]] （previous video）
+##The sample Image
+*[[BoundingRect_Sample.png](http://www.ne.jp/asahi/umi/noboru/img/BoundingRect_Sample.png) （previous video）
