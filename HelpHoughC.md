@@ -3,6 +3,7 @@
 [パラメータの日本語の説明 ->](#ja)
 
 # <a name="eng">Description of parameters
+[Hough transform](https://en.wikipedia.org/wiki/Hough_transform) is a feature extraction technique used in image analysis. I made this plugin without using OpenCV.  
 * min_radius
   * The minimum radius of the circle to detect
 * max_radius
@@ -23,6 +24,7 @@
   * The Hough image is a stack image.
 
 # <a name="ja">パラメータの説明
+[ハフ変換](https://ja.wikipedia.org/wiki/ハフ変換)は、画像処理における特徴抽出法の一つで、直線や円を抽出を行うものです。本プラグインは、勉強のためOpenCVは使わずに自分で実装しました。  
 * min_radius
   * 検出する円の最小半径
 * max_radius
