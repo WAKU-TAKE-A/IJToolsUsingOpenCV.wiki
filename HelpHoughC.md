@@ -11,7 +11,7 @@
   * The number of the steps
 * min_votes
   * The minimum number of votes
-  * To reduce this parameter to increase the detection number of circles
+  * To reduce this parameter, the detection number of circles is increased.
 * range_to_judge_same
   * the range to judge the same circle when the vote is the same
 * enable_add_roi
