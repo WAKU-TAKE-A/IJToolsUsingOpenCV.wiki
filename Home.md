@@ -4,5 +4,5 @@ Welcome to the IJToolsUsingOpenCV wiki!
 * [How to use OpenCV from ImageJ](HowToCmpile01)
 * [How to use OpenCV from ImageJ Part2](HowToCmpile02)
 
-# A brief description
+# Brief descriptions
 * [WK_HoughCircles](Help_WK_HoughCircles)
