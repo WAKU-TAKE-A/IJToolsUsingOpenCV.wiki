@@ -1,4 +1,4 @@
-#How to use OpenCV from ImageJ part2
+#How to use OpenCV from ImageJ Part2
 I created sample programs of the following functions. I think that the following functions are not available in the standard ImageJ.
 
 * convexHull()
