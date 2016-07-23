@@ -1,3 +1,6 @@
+[English description ->](#eng)  
+[日本語の説明（外部リンク） ->](http://www.ne.jp/asahi/umi/noboru/#How_to_use_OpenCV_from_ImageJ_Part2)
+
 # <a name="eng">How to use OpenCV from ImageJ Part2
 I created sample programs of the following functions. I think that the following functions are not available in the standard ImageJ.
 
