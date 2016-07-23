@@ -30,4 +30,4 @@ Sample programs and the sample image are located in the following.
 * [OCV_BoundingRect.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_BoundingRect.java) （previous video）
 
 ##The sample Image
-* [BoundingRect_Sample.png](http://www.ne.jp/asahi/umi/noboru/img/BoundingRect_Sample.png) （previous video）
+* [BoundingRect_Sample.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/BoundingRect_Sample.bmp) （previous video）
