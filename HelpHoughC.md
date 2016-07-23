@@ -33,13 +33,13 @@
   * 検出時のステップ数
 * min_votes
   * 最小投票数
-  * これを小さくしすぎると、検出する円が増えすぎてしまいます
+  * これを小さくすると、検出する円が増えます。
 * range_to_judge_same
   * 同一の円を抽出しているとみなす範囲
 * enable_add_roi
-  * RoiManagerに検出した円のROIを追加します
+  * RoiManagerに検出した円のROIを追加します。
 * enable_display_table
-  * ResultsTableを表示します
+  * ResultsTableを表示します。
 * enable_output_hough_image
-  * Hough画像を表示します
-  * スタック画像です
+  * Hough画像を表示します。
+  * スタック画像です。
