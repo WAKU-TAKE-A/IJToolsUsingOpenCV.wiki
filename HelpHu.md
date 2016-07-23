@@ -2,7 +2,7 @@
 [English description ->](#eng)  
 [日本語の説明 ->](#ja)
 
-# <a name="eng">A brief Description of parameters
+# <a name="eng">A brief Description
 HuMoments is one of [moment invariants](https://en.wikipedia.org/wiki/Image_moment). I made this plugin without using OpenCV.
 
 Column "Match" shows The degree to match the first row.
