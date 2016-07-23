@@ -1,6 +1,6 @@
 # WK_HoughCircles
-[English description ->](#eng)  
-[日本語の説明 ->](#ja)
+[English description of parameters->](#eng)  
+[パラメータの日本語の説明 ->](#ja)
 
 # <a name="eng">Description of parameters
 * min_radius
