@@ -1,7 +1,7 @@
-[English description ->](#the WK_HoughCircles plugin)  
-[日本語の説明 ->](#WK_HoughCirclesについて)
+[English description ->](#WK_HoughCircles(English))  
+[日本語の説明 ->](#WK_HoughCircles(日本語))
 
-# the WK_HoughCircles plugin
+# WK_HoughCircles(English)
 ## Description of parameters
 * min_radius
   * The minimum radius of the circle to detect
@@ -22,7 +22,7 @@
   * enable to display the hough image
   * The Hough image is a stack image.
 
-# WK_HoughCirclesについて
+# WK_HoughCircles(日本語)
 ## パラメータの説明
 * min_radius
   * 検出する円の最小半径
