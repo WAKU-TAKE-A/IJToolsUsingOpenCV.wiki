@@ -6,4 +6,4 @@ Welcome to the IJToolsUsingOpenCV wiki!
 
 # Brief descriptions
 * [WK_HoughCircles](HelpHoughC)
-* [WK_HoughCircles](HelpHu)
+* [WK_HuMoments](HelpHu)
