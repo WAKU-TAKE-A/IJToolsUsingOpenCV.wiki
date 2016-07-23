@@ -1,8 +1,8 @@
+# WK_HoughCircles
 [English description ->](#eng)  
 [日本語の説明 ->](#ja)
 
-# <a name="eng">WK_HoughCircles(English)
-## Description of parameters
+# <a name="eng">Description of parameters
 * min_radius
   * The minimum radius of the circle to detect
 * max_radius
@@ -22,8 +22,7 @@
   * enable to display the hough image
   * The Hough image is a stack image.
 
-# <a name="ja">WK_HoughCircles(日本語)
-## パラメータの説明
+# <a name="ja">パラメータの説明
 * min_radius
   * 検出する円の最小半径
 * max_radius
