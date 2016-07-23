@@ -14,7 +14,7 @@
   * The minimum number of votes
   * To reduce this parameter, the detection number of circles is increased.
 * range_to_judge_same
-  * the range to judge the same circle when the vote is the same
+  * the range to judge the same circle
 * enable_add_roi
   * enable to add ROIs to RoiManager
 * enable_display_table
@@ -35,7 +35,7 @@
   * 最小投票数
   * これを小さくしすぎると、検出する円が増えすぎてしまいます
 * range_to_judge_same
-  * 投票数が同じ時、同一の円を抽出しているとみなす範囲
+  * 同一の円を抽出しているとみなす範囲
 * enable_add_roi
   * RoiManagerに検出した円のROIを追加します
 * enable_display_table
