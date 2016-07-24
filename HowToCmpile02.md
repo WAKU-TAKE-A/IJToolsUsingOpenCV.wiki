@@ -15,9 +15,7 @@ I created sample programs of the following functions. I think that the following
 
 For more information, please see the video.
 
-[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ_part2.jpg)](http://www.youtube.com/embed/eEgV6jvVV0c)
-
-<iframe width="560" height="315" src="" frameborder="0" allowfullscreen></iframe>
+[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ_part2.jpg)](https://youtu.be/eEgV6jvVV0c)
 
 Sample programs and the sample image are located in the following.
 
