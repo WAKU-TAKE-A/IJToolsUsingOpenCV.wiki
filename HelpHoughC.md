@@ -37,6 +37,7 @@
   * これを小さくすると、検出する円が増えます。
 * range_to_judge_same
   * 同一の円を抽出しているとみなす範囲
+  * 同一の円とみなされた群において、XY座標は平均値、投票数は最大値を表示します。
 * enable_add_roi
   * RoiManagerに検出した円のROIを追加します。
 * enable_display_table
