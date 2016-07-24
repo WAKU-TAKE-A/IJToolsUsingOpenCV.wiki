@@ -1,5 +1,5 @@
 [English description ->](#eng)  
-[日本語の説明（外部リンク） ->](file:///C:/Users/nishida/Desktop/GIT/takehito_hp/index_base.html#Let's_check_the_operation_of_ExtendedPlugInFilter_eng)
+[日本語の説明（外部リンク） ->](http://www.ne.jp/asahi/umi/noboru/#Let's_check_the_operation_of_ExtendedPlugInFilter)
 
 # <a name="eng">Let's check the operation of ExtendedPlugInFilter
 "ExtendedPluginFilter" is an interface in the Java programming language. It is very important. 
