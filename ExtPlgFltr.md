@@ -15,8 +15,8 @@ Please see programming and testing video.
 
 The editing points of build.xml are as follows.
 
-``
+```
     <move todir="plugins">
         <fileset dir="${build.classes.dir}" includes="EX_*.class"/>
     </move>
-``
+```
