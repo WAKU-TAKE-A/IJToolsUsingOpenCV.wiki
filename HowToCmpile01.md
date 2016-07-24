@@ -6,7 +6,7 @@ The OpenCV of the Windows version has been wrapper for Java. I created plugin us
 
 The following video describes how to compile source codes.
 
-[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ.jpg)](http://www.youtube.com/embed/MSeVE_0RYM8)
+[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ.jpg)](https://youtu.be/MSeVE_0RYM8)
 
 ##Sample programs
 * [OCV__LoadLibrary.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV__LoadLibrary.java) （Load library）
