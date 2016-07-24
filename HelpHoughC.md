@@ -24,7 +24,8 @@
   * The Hough image is a stack image.
 
 # <a name="ja">パラメータの説明
-[ハフ変換](https://ja.wikipedia.org/wiki/ハフ変換)は、画像処理における特徴抽出法の一つで、直線や円を抽出を行うものです。本プラグインは、勉強のためOpenCVは使わずに自分で実装しました。  
+[ハフ変換](https://ja.wikipedia.org/wiki/ハフ変換)は、画像処理における特徴抽出法の一つで、直線や円を抽出を行うものです。  
+勉強のために、本プラグインはOpenCVは使わずに自分で実装しました。  
 * min_radius
   * 検出する円の最小半径
 * max_radius
