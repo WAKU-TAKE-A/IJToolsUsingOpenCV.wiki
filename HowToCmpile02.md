@@ -1,5 +1,5 @@
 [English description ->](#eng)  
-[日本語の説明（外部リンク） ->](https://waku-take-a.github.io/#How_to_use_OpenCV_from_ImageJ_Part2)
+[日本語の説明 ->](https://waku-take-a.github.io/#How_to_use_OpenCV_from_ImageJ_Part2)
 
 # <a name="eng">How to use OpenCV from ImageJ Part2
 I created sample programs of the following functions. I think that the following functions are not available in the standard ImageJ.

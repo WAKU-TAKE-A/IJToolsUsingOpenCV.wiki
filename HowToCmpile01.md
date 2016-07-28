@@ -1,5 +1,5 @@
 [English description ->](#eng)  
-[日本語の説明（外部リンク） ->](https://waku-take-a.github.io/#How_to_use_OpenCV_from_ImageJ)
+[日本語の説明 ->](https://waku-take-a.github.io/#How_to_use_OpenCV_from_ImageJ)
 
 # <a name="eng">How to use OpenCV from ImageJ
 The OpenCV of the Windows version has been wrapper for Java. I created plugin using "[boundingRect()](http://docs.opencv.org/master/d3/dc0/group__imgproc__shape.html#gacb413ddce8e48ff3ca61ed7cf626a366)" function  of OpenCV.
