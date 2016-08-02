@@ -1,7 +1,4 @@
-[English description ->](#eng)  
-[日本語の説明 ->](https://waku-take-a.github.io/#How_to_use_OpenCV_from_ImageJ_Part2)
-
-# <a name="eng">How to use OpenCV from ImageJ Part2
+# How to use OpenCV from ImageJ Part2
 I created sample programs of the following functions. I think that the following functions are not available in the standard ImageJ.
 
 * convexHull()
@@ -19,7 +16,7 @@ For more information, please see the video.
 
 Sample programs and the sample image are located in the following.
 
-##Sample programs
+## Sample programs
 * [OCV_ConvexHull.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_ConvexHull.java)
 * [OCV_FitEllipse.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_FitEllipse.java) 
 * [OCV_MinAreaRect.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_MinAreaRect.java) 
@@ -27,5 +24,5 @@ Sample programs and the sample image are located in the following.
 * [OCV__LoadLibrary.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV__LoadLibrary.java)
 * [OCV_BoundingRect.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_BoundingRect.java)
 
-##The sample Image
+## The sample Image
 * [BoundingRect_Sample.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/BoundingRect_Sample.bmp)
