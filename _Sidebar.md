@@ -1,2 +1,2 @@
-[“ú–{Œê”Å](Home)
+[Japanese Version](Home)
 [English version](Home_en)
