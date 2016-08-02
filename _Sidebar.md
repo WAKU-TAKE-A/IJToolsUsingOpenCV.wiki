@@ -1,2 +1,2 @@
-[Japanese Version](Home)  
-[English version](Home_en)  
+[Home of Japanese Version](Home)  
+[Home of English version](Home_en)  
