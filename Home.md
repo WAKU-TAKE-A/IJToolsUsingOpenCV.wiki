@@ -1,4 +1,4 @@
-ようこそ、「IJToolsUsingOpenCV」のwikiへ。
+「IJToolsUsingOpenCV」のwikiへようこそ。
 
 # HowTo
 * [ImageJからOpenCVを利用する方法について](HowToCmpile01_ja)
