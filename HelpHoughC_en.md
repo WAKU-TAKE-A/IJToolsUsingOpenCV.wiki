@@ -20,3 +20,4 @@
 * enable_output_hough_image
   * enable to display the hough image
   * The Hough image is a stack image.
+  
