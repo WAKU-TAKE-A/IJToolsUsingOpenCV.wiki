@@ -1,10 +1,9 @@
-Welcome to the IJToolsUsingOpenCV wiki!
+ようこそ、「IJToolsUsingOpenCV」のwikiへ。
 
 # HowTo
-* [How to use OpenCV from ImageJ](HowToCmpile01)
-* [How to use OpenCV from ImageJ Part2](HowToCmpile02)
-* [Let's check the operation of ExtendedPlugInFilter](ExtPlgFltr)
+* [ImageJからOpenCVを利用する方法について}(HowToCmpile01)
+* [ImageJからOpenCVを利用する方法について Part2}(HowToCmpile02)
 
-# Brief descriptions of plugins
-* [WK_HoughCircles](HelpHoughC)
-* [WK_HuMoments](HelpHu)
+# プラグインの簡単な説明
+* [WK_HoughCircles](HelpHoughC_jaja)
+* [WK_HuMoments](HelpHu_ja)
