@@ -11,3 +11,7 @@ The following video describes how to compile source codes.
 
 ##The sample image
 * [BoundingRect_Sample.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/BoundingRect_Sample.bmp)
+
+##Remarks
+* It is better not "plugins" keyword to the name of the project.
+* When these plugins are used in Fiji, turn on the checkbox of "Build JAR after Compiling". And In "<target name="-post-compile">", change "move" into "copy"
