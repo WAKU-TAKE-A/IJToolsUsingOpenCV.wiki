@@ -14,7 +14,7 @@ The following video describes how to compile source codes.
 
 ##Remarks
 * It is better not "plugins" keyword to the name of the project.
-* **When these plugins are used in Fiji, turn on the checkbox of "Build JAR after Compiling". And In "-post-compile", change "move" into "copy"**
+* **When the plugin are used in Fiji, turn on the checkbox of "Build JAR after Compiling". And In "-post-compile", change "move" into "copy"**
 * Add the following in "-post-compile".
 ```xml
         <move todir="plugins">
