@@ -3,7 +3,8 @@ OpenCVの関数[boundingRect()](http://docs.opencv.org/master/d3/dc0/group__imgp
 
 以下の動画で説明します。
 
-[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ.gif)](https://youtu.be/MSeVE_0RYM8)
+[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ.gif)](https://youtu.be/MSeVE_0RYM8)  
+(https://youtu.be/MSeVE_0RYM8)
 
 サンプルプログラムとサンプル画像は以下にあります。
 
