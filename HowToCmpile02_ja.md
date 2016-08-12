@@ -13,7 +13,8 @@
 
 詳しくは、動画をご覧ください。
 
-[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ_part2.jpg)](https://youtu.be/eEgV6jvVV0c)
+[![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ_part2.gif)](https://youtu.be/eEgV6jvVV0c)  
+(https://youtu.be/eEgV6jvVV0c)
 
 サンプルプログラムとサンプル画像は以下にあります。
 
