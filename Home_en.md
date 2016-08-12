@@ -2,7 +2,7 @@ Welcome to the IJToolsUsingOpenCV wiki !
 
 # HowTo
 * [How to use OpenCV from ImageJ](HowToCmpile01_en)
-* [How to use OpenCV from ImageJ Part2](HowToCmpile02)
+* [How to use OpenCV from ImageJ Part2](HowToCmpile02_en)
 
 # Brief descriptions of plugins
 * [WK_HoughCircles](HelpHoughC_en)
