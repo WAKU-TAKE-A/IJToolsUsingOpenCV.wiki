@@ -5,5 +5,6 @@ Welcome to the IJToolsUsingOpenCV wiki !
 * [How to use OpenCV from ImageJ Part2](HowToCmpile02_en)
 
 # Brief descriptions of plugins
+* [Class libraries that the prefix word is "OCV_"](HelpOCV_en)
 * [WK_HoughCircles](HelpHoughC_en)
 * [WK_HuMoments](HelpHu_en)
