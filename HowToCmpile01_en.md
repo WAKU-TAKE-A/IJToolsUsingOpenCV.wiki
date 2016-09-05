@@ -1,5 +1,5 @@
 # How to use OpenCV from ImageJ
-I created plugin using "[boundingRect()](http://docs.opencv.org/master/d3/dc0/group__imgproc__shape.html#gacb413ddce8e48ff3ca61ed7cf626a366)" function  of OpenCV.
+I created plugin using "[boundingRect()](http://docs.opencv.org/3.1.0/d3/dc0/group__imgproc__shape.html#gacb413ddce8e48ff3ca61ed7cf626a366)" function  of OpenCV.
 
 The following video describes how to compile source codes.
 
