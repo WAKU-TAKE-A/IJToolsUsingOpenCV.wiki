@@ -6,5 +6,6 @@
 
 # プラグインの簡単な説明
 * [OCVが先頭に付くライブラリ](HelpOCV_ja)
+* [OCV_ConnectedComponentsWithStats](HelpConnect_ja)
 * [WK_HoughCircles](HelpHoughC_ja)
 * [WK_HuMoments](HelpHu_ja)
