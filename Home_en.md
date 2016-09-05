@@ -6,5 +6,6 @@ Welcome to the IJToolsUsingOpenCV wiki !
 
 # Brief descriptions of plugins
 * [Class libraries that the prefix word is "OCV_"](HelpOCV_en)
+* [OCV_ConnectedComponentsWithStats](HelpConnect_en)
 * [WK_HoughCircles](HelpHoughC_en)
 * [WK_HuMoments](HelpHu_en)
