@@ -15,7 +15,7 @@ I created the movie of checking the operation.
 * [[ExtendedPlugInFilter_Sample1.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample1.bmp]]
 * [[ExtendedPlugInFilter_Sample2.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample2.bmp]]
 
-The editing content of build.xml is as follows.
+The edited part of build.xml is as follows.
 
 ```xml
     <move todir="plugins">
