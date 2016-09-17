@@ -17,7 +17,7 @@ For more information, please see the video.
 
 Sample programs and the sample image are located in the following.
 
-## Sample programs
+## The sample programs
 * [OCV_ConvexHull.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_ConvexHull.java)
 * [OCV_FitEllipse.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_FitEllipse.java) 
 * [OCV_MinAreaRect.java](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/blob/master/OCV_MinAreaRect.java) 
