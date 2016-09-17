@@ -3,6 +3,7 @@ Welcome to the IJToolsUsingOpenCV wiki !
 # HowTo
 * [How to use OpenCV from ImageJ](HowToCmpile01_en)
 * [How to use OpenCV from ImageJ Part2](HowToCmpile02_en)
+* [Let's check the operation of ExtendedPlugInFilter !](ExtPlgFlt_en)
 
 # Brief descriptions of plugins
 * [Class libraries that the prefix word is "OCV_"](HelpOCV_en)
