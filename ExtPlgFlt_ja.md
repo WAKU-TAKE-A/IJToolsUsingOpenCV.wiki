@@ -8,12 +8,12 @@ ExtendedPluginFilterは、ImageJにおいて非常に重要なインターフェ
 (https://youtu.be/JB6wTTqLFT8)
 
 ## サンプルプログラム
-* [[EX_ExtPlgFlt.java|https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/EX_ExtPlgFlt.java]]
+* [EX_ExtPlgFlt.java](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/EX_ExtPlgFlt.java)
 
 ## サンプル画像
-* [[ExtendedPlugInFilter_Sample0.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample0.bmp]]
-* [[ExtendedPlugInFilter_Sample1.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample1.bmp]]
-* [[ExtendedPlugInFilter_Sample2.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample2.bmp]]
+* [ExtendedPlugInFilter_Sample0.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample0.bmp)
+* [ExtendedPlugInFilter_Sample1.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample1.bmp)
+* [ExtendedPlugInFilter_Sample2.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample2.bmp)
 
 あと動画の途中で出てくる、build.xmlの編集内容は以下の通りです。
 

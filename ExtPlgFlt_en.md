@@ -8,12 +8,12 @@ I created the movie of checking the operation.
 (https://youtu.be/JB6wTTqLFT8)
 
 ## The sample program
-* [[EX_ExtPlgFlt.java|https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/EX_ExtPlgFlt.java]]
+* [EX_ExtPlgFlt.java](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/EX_ExtPlgFlt.java)
 
 ## The sample images
-* [[ExtendedPlugInFilter_Sample0.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample0.bmp]]
-* [[ExtendedPlugInFilter_Sample1.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample1.bmp]]
-* [[ExtendedPlugInFilter_Sample2.bmp|https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample2.bmp]]
+* [ExtendedPlugInFilter_Sample0.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample0.bmp)
+* [ExtendedPlugInFilter_Sample1.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample1.bmp)
+* [ExtendedPlugInFilter_Sample2.bmp](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/ExtendedPlugInFilter_Sample2.bmp)
 
 The edited part of build.xml is as follows.
 
