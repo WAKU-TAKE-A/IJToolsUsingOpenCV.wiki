@@ -11,5 +11,6 @@
 * [WK_HoughCircles](HelpHoughC_ja)
 * [WK_HuMoments](HelpHu_ja)
 
-ImageJに関するその他の記事を以下を[GitHub Pages](https://waku-take-a.github.io)に書きました。
+# その他
+ImageJに関する記事を以下を[GitHub Pages](https://waku-take-a.github.io)に書きました。
 
