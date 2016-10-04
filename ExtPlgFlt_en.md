@@ -1,6 +1,6 @@
 # Let's check the operation of ExtendedPlugInFilter !
 ExtendedPluginFilter is a very important interface int ImageJ.  
-There are other are interfaces, but how to use other interfaces are understood from how to use this.
+There are other are interfaces, but it's better to learn how to use this first of all.
 
 I created the movie of checking the operation.
 
