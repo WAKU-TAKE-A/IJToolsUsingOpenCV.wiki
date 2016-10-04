@@ -1,16 +1,16 @@
-uIJToolsUsingOpenCVv‚Ìwiki‚Ö‚æ‚¤‚±‚»B
+ã€ŒIJToolsUsingOpenCVã€ã®wikiã¸ã‚ˆã†ã“ãã€‚
 
 # HowTo
-* [ImageJ‚©‚çOpenCV‚ğ—˜—p‚·‚é•û–@‚É‚Â‚¢‚Ä](HowToCmpile01_ja)
-* [ImageJ‚©‚çOpenCV‚ğ—˜—p‚·‚é•û–@‚É‚Â‚¢‚Ä Part2](HowToCmpile02_ja)
-* [ExtendedPluginFilter‚Ì“®ì‚ğŠm”F‚µ‚æ‚¤I](ExtPlgFlt_ja)
+* [ImageJã‹ã‚‰OpenCVã‚’åˆ©ç”¨ã™ã‚‹æ–¹æ³•ã«ã¤ã„ã¦](HowToCmpile01_ja)
+* [ImageJã‹ã‚‰OpenCVã‚’åˆ©ç”¨ã™ã‚‹æ–¹æ³•ã«ã¤ã„ã¦ Part2](HowToCmpile02_ja)
+* [ExtendedPluginFilterã®å‹•ä½œã‚’ç¢ºèªã—ã‚ˆã†ï¼](ExtPlgFlt_ja)
 
-# ƒvƒ‰ƒOƒCƒ“‚ÌŠÈ’P‚Èà–¾
-* [OCV‚ªæ“ª‚É•t‚­ƒ‰ƒCƒuƒ‰ƒŠ](HelpOCV_ja)
+# ãƒ—ãƒ©ã‚°ã‚¤ãƒ³ã®ç°¡å˜ãªèª¬æ˜
+* [OCVãŒå…ˆé ­ã«ä»˜ããƒ©ã‚¤ãƒ–ãƒ©ãƒª](HelpOCV_ja)
 * [OCV_ConnectedComponentsWithStats](HelpConnect_ja)
 * [WK_HoughCircles](HelpHoughC_ja)
 * [WK_HuMoments](HelpHu_ja)
 
-# ‚»‚Ì‘¼
-ImageJ‚ÉŠÖ‚·‚é‹L–‚ğˆÈ‰º‚ğ[GitHub Pages](https://waku-take-a.github.io)‚É‘‚«‚Ü‚µ‚½B
+# ãã®ä»–
+ImageJã«é–¢ã™ã‚‹è¨˜äº‹ã‚’ã€[GitHub Pages](https://waku-take-a.github.io)ã«æ›¸ãã¾ã—ãŸã€‚
 
