@@ -4,6 +4,7 @@
 * [ImageJからOpenCVを利用する方法について](HowToCmpile01_ja)
 * [ImageJからOpenCVを利用する方法について Part2](HowToCmpile02_ja)
 * [ExtendedPluginFilterの動作を確認しよう！](ExtPlgFlt_ja)
+* [](HowToInst_ja)
 
 # プラグインの簡単な説明
 * [OCVが先頭に付くライブラリ](HelpOCV_ja)
