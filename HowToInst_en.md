@@ -4,4 +4,6 @@ It's necessary to copy created plugins (the class files) and the reference libra
 
 * Copy the class files to plugins folder.
 * Copy the reference jar files directly under plugins folder.
+  * opencv-***.jar and so on.
 * Copy the reference dll files to the root folder of ImageJ.
+  * opencv_java***.dll and so on.
