@@ -1,10 +1,10 @@
 I take notes of how to make a mask for grabCut().
 
-All areas of a mask image have to be formed with brightness to 0-3.
-0 : A background.
-1 : A foreground.
-2 : It seems to be a background.
-3 : It seems to be a foreground.
+All areas of a mask image have to be formed with brightness to 0-3.  
+0 : A background.  
+1 : A foreground.  
+2 : It seems to be a background.  
+3 : It seems to be a foreground.  
 
 If I don't think out a method to make a mask image , brightness is too low, and I don't know at all what was drawn where.
 
