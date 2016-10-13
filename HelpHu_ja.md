@@ -6,9 +6,10 @@ Huモーメントは、[モーメント不変量](https://en.wikipedia.org/wiki/
 
 「Match」列は、1行目のHuモーメントとの一致度を示します。「Rotation」列は、1行目との角度の差分です。ともに0に近いほど、一致しています。
 
-マクロで簡易の形状マッチングを作成してみました。
+マクロで簡易の形状マッチングを作成してみました。以下の手順で試してみてください。
 
-[こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_Humoments.zip)からzipファイルをダウンロードしてください。
-
-解凍後、全てのファイルをImageJで開き、MatchShapes_UsingHuMoments_Macro.txtを実行してください。
+* [こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_Humoments.zip)からzipファイルをダウンロードしてください。
+* 解凍します。
+* 全てのファイルをImageJで開きます。
+* MatchShapes_UsingHuMoments_Macro.txtを実行してください。
 
