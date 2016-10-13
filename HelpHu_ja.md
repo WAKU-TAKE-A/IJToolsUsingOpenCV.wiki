@@ -14,5 +14,5 @@ Huモーメントは、[モーメント不変量](https://en.wikipedia.org/wiki/
 * 全て展開します。
 * 全てのファイルをImageJで開きます。（テキストも含みます）
 * OCV__LoadLibraryを実行します。
-* MatchShapes_UsingHuMoments_Macro.txtを実行してください。
+* MatchShapes_UsingHuMoments_Macro.txtを実行（Macros -> Run Macro）してください。
 
