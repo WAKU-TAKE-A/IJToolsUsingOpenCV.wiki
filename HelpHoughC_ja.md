@@ -22,4 +22,12 @@
 * enable_output_hough_image
   * Hough画像を表示します。
   * スタック画像です。
-  
+
+## サンプル
+サンプル画像を用意しました。以下の手順で試してください。
+
+* [こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_HoughCircles.zip)からzipファイルをダウンロードしてください。
+* 全て展開します。
+* 全てのファイルをImageJで開きます。
+* OCV__LoadLibraryを実行します。
+* WK_HoughCirclesを実行し、example_of_hough_c_parameters.jpgと同じように設定してください。
