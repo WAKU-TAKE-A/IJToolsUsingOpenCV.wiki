@@ -12,7 +12,3 @@
 * [OCV_GrabCut](HelpGrabCut_ja)
 * [WK_HoughCircles](HelpHoughC_ja)
 * [WK_HuMoments](HelpHu_ja)
-
-# その他
-ImageJに関する記事を、[GitHub Pages](https://waku-take-a.github.io)に書きました。
-
