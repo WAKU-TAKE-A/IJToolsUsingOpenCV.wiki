@@ -1,9 +1,13 @@
 # OCV_ConnectedComponentsWithStats
 
-## ’ˆÓ“_
+## æ³¨æ„ç‚¹
 ![MyPicture](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/connected_01.jpg)
 
-uLabeld imagev‚âuResultsv‚ÍuconnectedComponentsWithStats()v‚ªo—Í‚µ‚½Œ‹‰Ê‚Å‚·B
+ã€ŒLabeled imageã€ã‚„ã€ŒResultsã€ã¯ã€ŒconnectedComponentsWithStats()ã€ãŒå‡ºåŠ›ã—ãŸçµæœã§ã™ã€‚
 
-uROI Managerv‚ÌROI‚ÍA‚»‚ê‚¼‚ê‚Ìƒ‰ƒxƒ‹‚ÌŠOü‚ğWandƒc[ƒ‹‚Å’Šo‚µ‚½‚à‚Ì‚Å‚·B<br>
-}‚Ì‚æ‚¤‚É’†g‚ª’†‹ó‚Ì}Œ`‚É‚Â‚¢‚Ä‚Í’ˆÓ‚ª•K—v‚Å‚·B
+ã€ŒROI Managerã€ã®ROIã¯ã€ãã‚Œãã‚Œã®ãƒ©ãƒ™ãƒ«ã®å¤–å‘¨ã‚’Wandãƒ„ãƒ¼ãƒ«ã§æŠ½å‡ºã—ãŸã‚‚ã®ã§ã™ã€‚<br>
+å›³ã®ã‚ˆã†ã«ä¸­èº«ãŒä¸­ç©ºã®å›³å½¢ã«ã¤ã„ã¦ã¯æ³¨æ„ãŒå¿…è¦ã§ã™ã€‚
+
+ã‚ã¨ã€0.9.7.5ã‚ˆã‚Šã€connectedComponentsWithStats()ã®ç¬¬6å¼•æ•°ï¼ˆint ltypeï¼‰ã‚’ã€CV_16Uã‹ã‚‰CV_32Sã«å¤‰æ›´ã—ã€ImageJã«ãŠã‘ã‚‹ã€ŒLabeled imageã€ã‚‚16bitã‹ã‚‰32bitã«å¤‰æ›´ã—ã¾ã—ãŸã€‚
+
+ãƒ©ãƒ™ãƒªãƒ³ã‚°ã§ãã‚‹æ•°ãŒå¢—ãˆã¾ã—ãŸã€‚
