@@ -9,8 +9,7 @@ jarファイルを作る方法を以下の動画にて説明します。（NetBe
 
 [![](http://img.youtube.com/vi/ORe7Gk072jM/0.jpg)](https://www.youtube.com/watch?v=ORe7Gk072jM)
 
-「コンパイル後にJARをビルド」を使わず、build.xmlのタスクで実現します。  
-こうすることで、より自由なJARの作成が可能になります。
+「コンパイル後にJARをビルド」を使わず、「build.xml」のタスクで実現します。より自由なJARの作成が可能になります。
 
 途中で追加しているタスクは、以下の通りです。
 
