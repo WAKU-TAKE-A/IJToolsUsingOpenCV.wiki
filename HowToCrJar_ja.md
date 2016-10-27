@@ -9,4 +9,20 @@ jarファイルを作る方法を以下の動画にて説明します。（NetBe
 
 [![](http://img.youtube.com/vi/ORe7Gk072jM/0.jpg)](https://www.youtube.com/watch?v=ORe7Gk072jM)
 
-途中で追加しているタスクは、[こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/added_task_01.txt)にあります。
+途中で追加しているタスクは、以下の通りです。
+
+```xml
+
+        <jar jarfile="IJTools_UsingOpenCV.jar">
+            <fileset dir="plugins" includes="OCV_*.class"/>
+            <manifest>
+                <attribute name="Main-Class" value="Main" />
+            </manifest>
+        </jar>
+        <jar jarfile="IJTools_Waku.jar">
+            <fileset dir="plugins" includes="WK_*.class"/>
+            <manifest>
+                <attribute name="Main-Class" value="Main" />
+            </manifest>
+        </jar>
+```
