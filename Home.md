@@ -5,6 +5,7 @@
 * [ImageJからOpenCVを利用する方法について Part2](HowToCmpile02_ja)
 * [ExtendedPluginFilterの動作を確認しよう！](ExtPlgFlt_ja)
 * [作成したプラグインのインストール方法](HowToInst_ja)
+* [jarファイルの作り方（例えばFiji用）](HowToCrJar_ja)
 
 # プラグインの簡単な説明
 * [OCVが先頭に付くライブラリ](HelpOCV_ja)
