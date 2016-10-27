@@ -1,9 +1,9 @@
 # jarファイルの作り方（例えばFiji用）
-ImageJプラグインであるclassファイルを、jarファイル化すると、有効な場合があります。
+classファイルをjarファイル化すると、有効な場合があります。
 
 1. 配布時に一つにまとまっていると便利
 2. Fijiで問題が発生しにくい
-  - Fijiにて、jar化しないで「IJToolsUsingOpenCV」を使うとします。「OCV__LoadLibrary」を実行後に、「OCV_***」を実行しても「Imgproc」を見つけることができません。
+  - Fijiにて、classファイルで「IJToolsUsingOpenCV」のプラグインを使うとします。「OCV__LoadLibrary」を実行後に、「OCV_***」を実行しても「Imgproc」を見つけることができません。（ImageJでは問題無いのですが。原因は分かりません。）
 
 jarファイルを作る方法を以下の動画にて説明します。（NetBeans8.1です）
 
