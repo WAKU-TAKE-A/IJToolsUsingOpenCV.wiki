@@ -5,6 +5,7 @@ Welcome to the IJToolsUsingOpenCV wiki !
 * [How to use OpenCV from ImageJ Part2](HowToCmpile02_en)
 * [Let's check the operation of ExtendedPlugInFilter !](ExtPlgFlt_en)
 * [How to install created plugins](HowToInst_en)
+* [How to create a jar file for Fiji etc](HowToCrJar_en)
 
 # Brief descriptions of plugins
 * [Class libraries that the prefix word is "OCV_"](HelpOCV_en)
