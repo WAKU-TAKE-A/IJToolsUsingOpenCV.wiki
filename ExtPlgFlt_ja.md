@@ -2,7 +2,7 @@
 ExtendedPluginFilterは、ImageJにおいて非常に重要なインターフェースです。  
 他にもインターフェースはありますが、とりあえずこれを覚えておけば、他のものは推測できると思います。
 
-プログラミング～動作確認までを行った動画を作成しましたので、ご覧ください。
+プログラミング～動作確認までを行った動画を作成しましたので、ご覧ください。（下のGIF画像はダイジェスト版です）
 
 [![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/Let_us_check_the_operation_of_ExtendedPlugInFilter.gif)](https://youtu.be/JB6wTTqLFT8)  
 (https://youtu.be/JB6wTTqLFT8)
