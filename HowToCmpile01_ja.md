@@ -1,7 +1,7 @@
 # ImageJからOpenCVを利用する方法について
 OpenCVの関数[boundingRect()](http://docs.opencv.org/3.1.0/d3/dc0/group__imgproc__shape.html#gacb413ddce8e48ff3ca61ed7cf626a366)を利用するプラグインを作りました。
 
-以下の動画で説明します。
+以下の動画で説明します。（下のGIF画像はダイジェスト版です）
 
 [![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ.gif)](https://youtu.be/MSeVE_0RYM8)  
 (https://youtu.be/MSeVE_0RYM8)
