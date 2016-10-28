@@ -11,7 +11,7 @@
 * minEnclosingCircle()
   - 点集合を囲む最小外接円を求めます
 
-詳しくは、動画をご覧ください。
+詳しくは、動画をご覧ください。（下のGIF画像はダイジェスト版です）
 
 [![MyVideo](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki/img/How_to_use_OpenCV_from_ImageJ_part2.gif)](https://youtu.be/eEgV6jvVV0c)  
 (https://youtu.be/eEgV6jvVV0c)
