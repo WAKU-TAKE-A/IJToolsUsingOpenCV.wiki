@@ -21,7 +21,7 @@ OpenCVの関数[boundingRect()](http://docs.opencv.org/3.1.0/d3/dc0/group__imgpr
 * 1分、プロジェクトの名前
   - プロジェクトの名前に「plugins」のキーワードは入れない方が良いです。プラグインがImageJに登録される階層がおかしくなる場合があります。
 * 2分20秒、プロバティ設定
-  - 「コンパイル後にJARをビルド」のチェックをOFFします。**Fijiで利用する場合にはJAR化しておく必要があります。この場合、チェックをONします。更に「-post-compile」において、moveをcopyに変更してください。**
+  - 「コンパイル後にJARをビルド」のチェックをOFFします。Fijiで利用する場合にはJAR化しておく必要があります。~~この場合、チェックをONします。更に「-post-compile」において、moveをcopyに変更してください。~~[jarファイルの作り方（例えばFiji用）](HowToCrJar_ja)を参照してください。
 * 3分30秒4、xml編集
   - 「-post-compile」に以下を追加します
 ```xml
