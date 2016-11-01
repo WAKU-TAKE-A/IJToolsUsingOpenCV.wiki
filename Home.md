@@ -13,3 +13,4 @@
 * [OCV_GrabCut](HelpGrabCut_ja)
 * [WK_HoughCircles](HelpHoughC_ja)
 * [WK_HuMoments](HelpHu_ja)
+* [WK_RoiMan_LinearFitting](HelpLinFit_ja)
