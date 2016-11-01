@@ -20,4 +20,11 @@
 * enable_output_hough_image
   * enable to display the hough image
   * The Hough image is a stack image.
+
+# Sample
+The sample picture was prepared. Please try it in the following procedures.  
+* Download the zip file from [here](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_HoughCircles.zip).
+* Unzip the file.
+* Open all files with ImageJ.
+* Run WK_HoughCircles, set it in the same way as example_of_hough_c_parameters.jpg.
   
