@@ -12,7 +12,7 @@ Try it in the following procedures.
 * Run OCV__LoadLibrary.
 * Run RoiMan_LinearFitting_Macro.txt (Macros -> Run Macro)
 
-It is checked with lsfit() of statistical analysis R. (Analyze ⇒ Tools ⇒ Save XY Coordinates) 
+It is checked with lsfit() of statistical analysis R.
 
 |Intercept|X|
 |:--:|:--:|
