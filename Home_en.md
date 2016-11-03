@@ -13,3 +13,4 @@ Welcome to the IJToolsUsingOpenCV wiki !
 * [OCV_GrabCut](HelpGrabCut_en)
 * [WK_HoughCircles](HelpHoughC_en)
 * [WK_HuMoments](HelpHu_en)
+* [WK_RoiMan_LinearFitting](HelpLinFit_en)
