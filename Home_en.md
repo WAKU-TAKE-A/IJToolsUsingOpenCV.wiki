@@ -9,6 +9,7 @@ Welcome to the IJToolsUsingOpenCV wiki !
 
 # Brief descriptions of plugins
 * [Class libraries that the prefix word is "OCV_"](HelpOCV_en)
+* [Class libraries that the prefix word is "WK_RoiMan"](HelpWkRoiMan_en)
 * [OCV_ConnectedComponentsWithStats](HelpConnect_en)
 * [OCV_GrabCut](HelpGrabCut_en)
 * [WK_HoughCircles](HelpHoughC_en)
