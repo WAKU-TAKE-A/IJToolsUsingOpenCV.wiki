@@ -1,4 +1,4 @@
-# 簡単な説明
+# WK_RoiManが先頭に付くライブラリ
 RoiManagerをより使いやすくするためのプラグインです。
 
 * WK_RoiMan_DisplayedInTheCenter
