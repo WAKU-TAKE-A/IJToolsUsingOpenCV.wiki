@@ -1,4 +1,4 @@
-# WK_RoiMan系のプラグイン
+# 簡単な説明
 RoiManagerをより使いやすくするためのプラグインです。
 
 * WK_RoiMan_DisplayedInTheCenter
