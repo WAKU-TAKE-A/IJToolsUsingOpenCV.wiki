@@ -9,6 +9,7 @@
 
 # プラグインの簡単な説明
 * [OCVが先頭に付くライブラリ](HelpOCV_ja)
+* [WK_RoiManが先頭に付くライブラリ](HelpWkRoiMan_ja)
 * [OCV_ConnectedComponentsWithStats](HelpConnect_ja)
 * [OCV_GrabCut](HelpGrabCut_ja)
 * [WK_HoughCircles](HelpHoughC_ja)
