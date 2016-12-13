@@ -3,9 +3,9 @@
 
 Windows版OpenCVにはJava用のラッパーが用意されています。これを使ったOpenCVの関数を利用するプラグインです。
 
-コンパイルは、ImageJの「Compile and Run」でも出来ますが、便利とは言えません。NetBeansをおすすめします。
+コンパイルは、ImageJの「Compile and Run」でも出来ますが、便利とは言えません。
 
-以下のHowToで説明します。思ったより簡単で自分でも驚きました。
+NetBeansをおすすめします。以下のHowToで説明します。思ったより簡単で自分でも驚きました。
 
 ## HowTo
 * [ImageJからOpenCVを利用する方法について](HowToCmpile01_ja)
