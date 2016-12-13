@@ -29,6 +29,7 @@ Windows版OpenCVにはJava用のラッパーが用意されています。これ
 # その他
 ImageJに関する記事を、[GitHub Pages](https://waku-take-a.github.io/ImageJ.html)に書きました。
 
+# 連絡先
 疑問・不具合などありましたら、以下に連絡をお願いします。
 * [ツイッター](https://twitter.com/WAKU_TAKE_A?lang=ja)
 * <takehito.nishida@gmail.com>
