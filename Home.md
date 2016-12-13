@@ -3,13 +3,9 @@ IJToolsUsingOpenCVは、ImageJ用のプラグインです。
 
 Windows版OpenCVにはJava用のラッパーが用意されています。これを使ったOpenCVの関数を利用するプラグインです。
 
-コンパイルは、ImageJの「Compile and Run」でも出来ますが、便利とは言えません。NetBeansをおすすめします。  
-以下のHowToで説明します。思ったより簡単で自分でも驚きました。
+コンパイルは、ImageJの「Compile and Run」でも出来ますが、便利とは言えません。NetBeansをおすすめします。
 
-あと、  
-作成したプラグインのインストール方法や簡単な説明 ⇒ [GitHubのWiki](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/wiki)  
-作成したプラグインのバイナリー ⇒ [Release](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/releases)  
-ImageJに関する記事 ⇒ [GitHub Pages](https://waku-take-a.github.io)
+以下のHowToで説明します。思ったより簡単で自分でも驚きました。
 
 # HowTo
 * [ImageJからOpenCVを利用する方法について](HowToCmpile01_ja)
@@ -28,7 +24,7 @@ ImageJに関する記事 ⇒ [GitHub Pages](https://waku-take-a.github.io)
 * [WK_RoiMan_LinearFitting](HelpLinFit_ja)
 
 # プラグインのバイナリー
-作成したプラグインのバイナリーを、[Release](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/releases)に置いておきます。
+作成したプラグインのバイナリー(classファイル)を、[Release](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/releases)に置いておきます。
 
 # その他
 ImageJに関する記事を、[GitHub Pages](https://waku-take-a.github.io/ImageJ.html)に書きました。
