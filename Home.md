@@ -1,4 +1,4 @@
-## 「IJToolsUsingOpenCV」のwikiへようこそ。
+## 「IJToolsUsingOpenCV」のwikiへようこそ
 「IJToolsUsingOpenCV」は、ImageJ用のプラグインです。
 
 Windows版OpenCVにはJava用のラッパーが用意されています。これを使ったOpenCVの関数を利用するプラグインです。
