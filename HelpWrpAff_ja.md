@@ -15,10 +15,10 @@ dst(x,y) = src(M<sub>11</sub>x + M<sub>12</sub>y + M<sub>13</sub>, M<sub>21</sub
  - アフィン変換を反転します。
 
 ## サンプル
-マクロで簡易の形状マッチングを作成してみました。以下の手順で試してみてください。
+サンプルマクロを用意しました。以下の手順で試してください。
 
 * [こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_Humoments.zip)からzipファイルをダウンロードしてください。
 * 全て展開します。
-* 全てのファイルをImageJで開きます。（テキストも含みます）
+* src.pngとRoiSet.zipとAffine_Macro.txtを開きます。
 * OCV__LoadLibraryを実行します。
-* MatchShapes_UsingHuMoments_Macro.txtを実行（Macros -> Run Macro）してください。
+* Affine_Macro.txtを実行（Macros -> Run Macro）してください。
