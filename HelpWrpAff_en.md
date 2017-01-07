@@ -16,6 +16,8 @@ It's as follows as related plugins.
 
 ## Sample
 The sample was prepared. Please try it in the following procedures.    
+OCV_WarpAffine and OCV_InvertAffineTransform read data of ResultsTable as character string, and convert into numerical values. Quotation marks (" and ') are ignored.
+
 * Download the zip file from [here](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_Affine.zip).
 * Unzip the file.
 * Open src.png, RoiSet.zip and Affine_Macro.txt.
