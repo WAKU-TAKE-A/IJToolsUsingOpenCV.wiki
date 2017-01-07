@@ -1,7 +1,7 @@
 # OCV_WarpAffine
 
 ## 簡単な説明
-2×3行列でアフィン変換します。
+計算で導出した、もしくはファイルから読み込んだ2×3行列でアフィン変換します。
 
 dst(x,y) = src(M<sub>11</sub>x + M<sub>12</sub>y + M<sub>13</sub>, M<sub>21</sub>x + M<sub>22</sub>y + M<sub>23</sub>)
 
