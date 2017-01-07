@@ -15,7 +15,9 @@ dst(x,y) = src(M<sub>11</sub>x + M<sub>12</sub>y + M<sub>13</sub>, M<sub>21</sub
  - アフィン変換を反転します。
 
 ## サンプル
-サンプルマクロを用意しました。以下の手順で試してください。
+サンプルマクロを用意しました。以下の手順で試してください。  
+OCV_WarpAffineやOCV_InvertAffineTransformは、ResultsTableのデータを文字列として読み込み数値に変換します。  
+その際"や'がある場合は無視します。
 
 * [こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_Affine.zip)からzipファイルをダウンロードしてください。
 * 全て展開します。
