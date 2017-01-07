@@ -19,6 +19,7 @@ NetBeansをおすすめします。以下のHowToで説明します。思った�
 * [WK_RoiManが先頭に付くライブラリ](HelpWkRoiMan_ja)
 * [OCV_ConnectedComponentsWithStats](HelpConnect_ja)
 * [OCV_GrabCut](HelpGrabCut_ja)
+* [OCV_WarpAffine](HelpWrpAff_ja)
 * [WK_HoughCircles](HelpHoughC_ja)
 * [WK_HuMoments](HelpHu_ja)
 * [WK_RoiMan_LinearFitting](HelpLinFit_ja)
