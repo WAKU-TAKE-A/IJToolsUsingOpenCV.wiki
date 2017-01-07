@@ -15,9 +15,9 @@ It's as follows as related plugins.
  - Inverts an affine transformation.
 
 ## Sample
-A simple shape matching was made. Try it in the following procedures.  
-* Download the zip file from [here](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_Humoments.zip).
+The sample was prepared. Please try it in the following procedures.    
+* Download the zip file from [here](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_Affine.zip).
 * Unzip the file.
-* Open all files with ImageJ.
+* Open src.png, RoiSet.zip and Affine_Macro.txt.
 * Run OCV__LoadLibrary.
-* Run MatchShapes_UsingHuMoments_Macro.txt (Macros -> Run Macro)
+* Run Affine_Macro.txt (Macros -> Run Macro)
