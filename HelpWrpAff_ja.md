@@ -17,7 +17,7 @@ dst(x,y) = src(M<sub>11</sub>x + M<sub>12</sub>y + M<sub>13</sub>, M<sub>21</sub
 ## サンプル
 サンプルマクロを用意しました。以下の手順で試してください。
 
-* [こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_WK_Humoments.zip)からzipファイルをダウンロードしてください。
+* [こちら](https://github.com/WAKU-TAKE-A/IJSampleProgram/blob/master/Sample_Affine.zip)からzipファイルをダウンロードしてください。
 * 全て展開します。
 * src.pngとRoiSet.zipとAffine_Macro.txtを開きます。
 * OCV__LoadLibraryを実行します。
