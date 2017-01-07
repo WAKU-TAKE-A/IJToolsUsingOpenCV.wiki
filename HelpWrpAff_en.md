@@ -1,7 +1,7 @@
 # OCV_WarpAffine
 
 ## A brief Description
-Using 2×3 matrix, applies an affine transformation to an image.  
+Applies an affine transformation to an image using 2×3 matrix,   
 
 dst(x,y) = src(M<sub>11</sub>x + M<sub>12</sub>y + M<sub>13</sub>, M<sub>21</sub>x + M<sub>22</sub>y + M<sub>23</sub>)
 
