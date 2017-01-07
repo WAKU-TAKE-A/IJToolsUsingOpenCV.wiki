@@ -17,6 +17,7 @@ It is described in the followings. I think very easy way.
 * [Class libraries that the prefix word is "WK_RoiMan"](HelpWkRoiMan_en)
 * [OCV_ConnectedComponentsWithStats](HelpConnect_en)
 * [OCV_GrabCut](HelpGrabCut_en)
+* [HelpWrpAff](HelpWrpAff_en)
 * [WK_HoughCircles](HelpHoughC_en)
 * [WK_HuMoments](HelpHu_en)
 * [WK_RoiMan_LinearFitting](HelpLinFit_en)
