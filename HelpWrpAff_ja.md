@@ -8,7 +8,7 @@ dst(x,y) = src(M<sub>11</sub>x + M<sub>12</sub>y + M<sub>13</sub>, M<sub>21</sub
 関連するプラグインとしては、
 
 * OCV_GetAffineTransform
- - 3 組の対応する点からアフィン変換を計算します。
+ - 3組の対応する点からアフィン変換を計算します。
 * OCV_GetRotationMatrix2D
  - 2Dの回転のアフィン行列を計算します。
 * OCV_InvertAffineTransform
