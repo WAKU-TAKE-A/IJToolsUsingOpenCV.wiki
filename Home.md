@@ -1,36 +1,5 @@
-## 「IJToolsUsingOpenCV」のwikiへようこそ
-「IJToolsUsingOpenCV」は、ImageJ用のプラグインです。
+「GitHub Pages」に移動しました。
+[日本語の詳細な説明 - >](https://waku-take-a.github.io/ImageJ%25E3%2581%258B%25E3%2582%2589OpenCV%25E3%2582%2592%25E5%2588%25A9%25E7%2594%25A8%25E3%2581%2597%25E3%2582%2588%25E3%2581%2586%25EF%25BC%2581.html)  
 
-Windows版OpenCVにはJava用のラッパーが用意されています。これを使ったOpenCVの関数を利用するプラグインです。
-
-コンパイルは、ImageJの「Compile and Run」でも出来ますが、便利とは言えません。
-
-NetBeansをおすすめします。以下のHowToで説明します。思ったより簡単で自分でも驚きました。
-
-## HowTo
-* [ImageJからOpenCVを利用する方法について](HowToCmpile01_ja)
-* [ImageJからOpenCVを利用する方法について Part2](HowToCmpile02_ja)
-* [ExtendedPluginFilterの動作を確認しよう！](ExtPlgFlt_ja)
-* [作成したプラグインのインストール方法](HowToInst_ja)
-* [jarファイルの作り方（例えばFiji用）](HowToCrJar_ja)
-
-## プラグインの簡単な説明
-* [OCVが先頭に付くライブラリ](HelpOCV_ja)
-* [WK_RoiManが先頭に付くライブラリ](HelpWkRoiMan_ja)
-* [OCV_ConnectedComponentsWithStats](HelpConnect_ja)
-* [OCV_GrabCut](HelpGrabCut_ja)
-* [OCV_WarpAffine](HelpWrpAff_ja)
-* [WK_HoughCircles](HelpHoughC_ja)
-* [WK_HuMoments](HelpHu_ja)
-* [WK_RoiMan_LinearFitting](HelpLinFit_ja)
-
-## プラグインのバイナリー
-作成したプラグインのバイナリー(classファイル)を、[Release](https://github.com/WAKU-TAKE-A/IJToolsUsingOpenCV/releases)に置いておきます。
-
-## その他
-ImageJに関する記事を、[GitHub Pages](https://waku-take-a.github.io/ImageJ.html)に書きました。
-
-## 連絡先
-疑問・不具合などありましたら、以下に連絡をお願いします。
-* [ツイッター](https://twitter.com/WAKU_TAKE_A?lang=ja)
-* <takehito.nishida@gmail.com>
+This page is moved to "GitHub Pages".
+[The english detail discriptions - >](https://waku-take-a.github.io/Let_us_try_opencv_from_imagej_en.html)
