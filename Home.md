@@ -9,9 +9,8 @@ I have made plugins for ImageJ that uses a part of OpenCV's functions.
 
 ## Purpose
 
-* For using OpenCV functions easily or for checking it easily.
+* For using OpenCV functions easily or for checking the result of the processing eassily.
 * For adding a function not included in ImageJ.
-* ImagJ plugin model.
 
 The processing speed is not pursued. We prioritize the code to be easy to understand.
 
@@ -31,9 +30,8 @@ OpenCVの関数の一部を利用するImageJ用プラグインを作りまし�
 
 ## 目的
 
-* 手軽にOpenCVの関数を利用したり確認したりしたい
+* 手軽にOpenCVの関数を利用したり、その処理の結果を確認したりしたい
 * ImageJにない機能を追加したい
-* ImageJ用プラグインのひな形
 
 処理速度は追及していません。コードが分かりやすくなるのを優先しています。
 
